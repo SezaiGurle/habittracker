@@ -1,0 +1,53 @@
+{
+  "expo": {
+    "name": "Rutin",
+    "slug": "rutin",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "bundleIdentifier": "com.rutin.habittracker",
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.rutin.habittracker",
+      "adaptiveIcon": {
+        "backgroundColor": "#F4F2EC"
+      }
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "defaultChannel": "daily-reminders",
+          "color": "#7772E8"
+        }
+      ],
+      [
+        "expo-widgets",
+        {
+          "enableAndroid": true,
+          "bundleIdentifier": "com.rutin.habittracker.ExpoWidgetsTarget",
+          "groupIdentifier": "group.com.rutin.habittracker",
+          "widgets": [
+            {
+              "name": "HabitWidget",
+              "displayName": "Rutin",
+              "description": "Bugünkü alışkanlıklarının ilerlemesi",
+              "ios": {
+                "supportedFamilies": ["systemSmall", "systemMedium"],
+                "initialLayout": "./widgets/HabitWidget.ios.tsx"
+              },
+              "android": {
+                "targetCellWidth": 4,
+                "targetCellHeight": 2,
+                "resizeMode": "horizontal",
+                "initialLayout": "./widgets/HabitWidget.android.tsx"
+              }
+            }
+          ]
+        }
+      ]
+    ]
+  }
+}
